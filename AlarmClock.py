@@ -11,7 +11,7 @@ window.resizable(width=False, height=False)
 window.geometry("500x300")
 alarm_time  = None
 
-
+# function for getting the current time
 def get_current_time():
     current_time = datetime.now()
     time_label.config(text = current_time.strftime("%H:%M:%S"))
@@ -34,15 +34,6 @@ def compare_alarm_with_current_time (current_time):
         messagebox.showinfo("Showinfo", "You alarm happened")
         alarm_time = None
         latest_alarm_label.configure(text =" No alarm has been set  . . .")
-
-
-
-
-
-
-
-
-
 
 
 # current time
