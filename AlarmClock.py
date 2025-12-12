@@ -9,3 +9,46 @@ window = tk.Tk()
 window.title("Alarm Clock ")
 window.resizable(width=False, height=False)
 window.geometry("500x300")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# current time
+time_label  = tk.Label(window , text = "00:00:00" , font  = ("Tahoma" , 28))
+time_label.pack()
+
+# text input hour
+tk.Label(window , text = "Set Hour" , font  = ("Tahoma" , 15)).pack()
+# input entry
+hour_alarm_entry = tk.Entry(window)
+hour_alarm_entry.pack()
+
+# text input minute
+tk.Label(window , text = "Set Minute" , font  = ("Tahoma" , 15)).pack()
+# input entry
+minute_alarm_entry = tk.Entry(window)
+minute_alarm_entry.pack()
+
+# button for set alarm
+tk.Button(window , text = "Set Alarm" , command = set_alarm).pack()
+
+# showing the last alarm
+latest_alarm_label  = tk.Label(window , text = "No alarm has been set  . . .")
+latest_alarm_label.pack()
