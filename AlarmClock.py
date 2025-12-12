@@ -20,7 +20,6 @@ def get_current_time():
 
 
 #function to set alarm timer
-
 def set_alarm():
     global alarm_time
     current_time = datetime.now()
@@ -28,6 +27,13 @@ def set_alarm():
     latest_alarm_label.configure(text  = alarm_time.strftime("%H:%M:%S"))
 
 
+# function for comparing time with alarm
+def compare_alarm_with_current_time (current_time):
+    global alarm_time
+    if alarm_time is not None   and    alarm_time <= current_time:
+        messagebox.showinfo("Showinfo", "You alarm happened")
+        alarm_time = None
+        latest_alarm_label.configure(text =" No alarm has been set  . . .")
 
 
 
