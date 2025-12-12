@@ -9,6 +9,7 @@ window = tk.Tk()
 window.title("Alarm Clock ")
 window.resizable(width=False, height=False)
 window.geometry("500x300")
+alarm_time  = None
 
 
 
@@ -17,6 +18,13 @@ window.geometry("500x300")
 
 
 
+#function to set alarm timer
+
+def set_alarm():
+    global alarm_time
+    current_time = datetime.now()
+    alarm_time = current_time.replace(hour = int(hour_alarm_entry.get()) , minute = int(minute_alarm_entry.get()) , second = 0 , microsecond = 0 )
+    latest_alarm_label.configure(text  = alarm_time.strftime("%H:%M:%S"))
 
 
 
