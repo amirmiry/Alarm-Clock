@@ -12,10 +12,11 @@ window.geometry("500x300")
 alarm_time  = None
 
 
-
-
-
-
+def get_current_time():
+    current_time = datetime.now()
+    time_label.config(text = current_time.strftime("%H:%M:%S"))
+    compare_alarm_with_current_time(current_time)
+    window.after(1000, get_current_time)
 
 
 #function to set alarm timer
