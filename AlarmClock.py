@@ -67,3 +67,10 @@ tk.Button(window , text = "Set Alarm" , command = set_alarm).pack()
 # showing the last alarm
 latest_alarm_label  = tk.Label(window , text = "No alarm has been set  . . .")
 latest_alarm_label.pack()
+
+
+
+
+# running application
+get_current_time()
+window.mainloop()
